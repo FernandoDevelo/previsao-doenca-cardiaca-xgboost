@@ -1,7 +1,3 @@
-# previsao-doenca-cardiaca-xgboost
-nesse projeto, utilizo o modelo de alta performance XGBOOST com hiperparametros para criar previsões com acurácia de 86%
-
-
 # Previsão de Doença Cardíaca com XGBoost
 
 Projeto de classificação binária para identificar a presença ou ausência de doença cardíaca a partir de variáveis clínicas e laboratoriais.
@@ -27,6 +23,10 @@ Comparar um modelo base de árvore de decisão (`DecisionTreeClassifier`) com o 
 | Decision Tree | 0.76 | 0.70 | 0.79 | 0.75 |
 | XGBoost (padrão) | 0.81 | 0.77 | 0.83 | 0.80 |
 | XGBoost (ajustado) | 0.85 | 0.81 | 0.88 | 0.84 |
+
+![box_plot](xgboost_classif.png)
+![count_plot](xgboost_classif_2.png)
+
 
 ## Tecnologias Utilizadas
 - Python, Pandas, NumPy
